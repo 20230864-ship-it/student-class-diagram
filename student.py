@@ -42,17 +42,3 @@ class Student:
             f"Courses: {courses}\n"
             f"Honors: {honors}"
         )
-
-
-if __name__ == "__main__":
-    student_id = "YOUR_STUDENT_ID"
-    student = Student(student_id, "Deniz Kaya", "Computer Engineering")
-
-    student.enroll("CSE101")
-    student.enroll("MAT102")
-    student.update_gpa(3.65)
-    print(student.summary())
-
-    student.withdraw("MAT102")
-    print("\nAfter withdrawal")
-    print(student.summary())
